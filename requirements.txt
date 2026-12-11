@@ -1,0 +1,1 @@
+discord.py-self&gt;=1.9.2
